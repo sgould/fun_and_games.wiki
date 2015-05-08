@@ -8,6 +8,6 @@ Converting from avi to mpeg:
 
 Create a video from a sequence of images:
 
-    avconc -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
+    avconv -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
 
 
