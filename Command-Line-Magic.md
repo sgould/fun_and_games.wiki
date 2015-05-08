@@ -9,5 +9,5 @@ Converting from avi to mpeg:
 Create a video from a sequence of images:
 
     avconv -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
-
+    avconv -i "<input>%04d.png" -vcodec h264 -crf 1 -r 24 <output>.mp4
 
