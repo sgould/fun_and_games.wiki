@@ -1,4 +1,4 @@
-# Stuff I Use on the Command Line and Always Forget
+This page contains useful commands that I use often but always forget.
 
 ## Making Videos
 
