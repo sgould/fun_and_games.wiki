@@ -11,6 +11,6 @@ Create a video from a sequence of images:
     avconv -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
     avconv -i "<input>%04d.png" -vcodec h264 -crf 1 -r 24 <output>.mp4
 
-## Ubuntu Networks Troubles
+## Ubuntu Network Troubles
 
     sudo service network-manager restart
