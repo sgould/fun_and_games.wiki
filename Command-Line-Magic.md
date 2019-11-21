@@ -2,6 +2,10 @@ This page contains useful commands that I use often but always forget.
 
 ## Making Videos
 
+Converting mp4 files to play on Windows:
+
+     ffmpeg -i <input>.mp4 -c:v libx264 -strict -2 -preset slow -pix_fmt yuv420p <output>.mp4
+
 Converting from avi to mpeg:
 
     avconv -i <input>.avi -vcodec mpeg4 -b:v 1200k <output>.mp4
