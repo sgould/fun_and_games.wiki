@@ -5,6 +5,7 @@ This page contains useful commands that I use often but always forget.
 Converting from avi to mpeg:
 
     avconv -i <input>.avi -vcodec mpeg4 -b:v 1200k <output>.mp4
+    ffmpeg -i <input>.avi -c:v mpeg4 <output>.mp4
 
 Create a video from a sequence of images:
 
