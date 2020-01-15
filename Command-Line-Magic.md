@@ -16,6 +16,12 @@ Create a video from a sequence of images:
     avconv -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
     avconv -i "<input>%04d.png" -vcodec h264 -crf 1 -r 24 <output>.mp4
 
+## More Video Tricks
+
+Displaying frame size for each video in a directory:
+
+     for i in <dir>/*; do ffprobe -v error -show_streams ${i} | grep "^width"; done
+
 ## Ubuntu Network Troubles
 
     sudo service network-manager restart
