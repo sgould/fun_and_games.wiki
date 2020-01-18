@@ -16,6 +16,8 @@ Create a video from a sequence of images:
     avconv -i "<input>%d.png" -vcodec mpeg4 <output>.mp4
     avconv -i "<input>%04d.png" -vcodec h264 -crf 1 -r 24 <output>.mp4
 
+Combining multiple videos into a single video: see [this stackoverflow post](https://stackoverflow.com/questions/11552565/vertically-or-horizontally-stack-mosaic-several-videos-using-ffmpeg/33764934#33764934).
+
 ## More Video Tricks
 
 Displaying frame size for each video in a directory:
