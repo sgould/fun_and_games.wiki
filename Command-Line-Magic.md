@@ -27,3 +27,14 @@ Displaying frame size for each video in a directory:
 ## Ubuntu Network Troubles
 
     sudo service network-manager restart
+
+## Nohup for jobs requiring input (e.g., password)
+
+```
+<command>               # run the command and enter input needed
+[Ctrl-Z]                # pause the job
+ps                      # get list of currently running processes
+disown -h <process id>  # disown the process so that it continues running when the shell is closed
+jobs                    # get list of suspended jobs
+bg <job id>             # continue running the job in the background
+```
