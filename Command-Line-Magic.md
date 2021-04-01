@@ -38,3 +38,15 @@ disown -h <process id>  # disown the process so that it continues running when t
 jobs                    # get list of suspended jobs
 bg <job id>             # continue running the job in the background
 ```
+
+## Multi-hop SSH Forwarding
+
+* from localhost:
+```
+ssh -L 9998:<host2>:22 -N <user>@<host1>
+ssh -L 9999:localhost:1234 -N -p 9998 <user>@localhost
+```
+
+* start job on `<host2>` listening on port 1234
+* open browser and go to `localhost:9999`
+
