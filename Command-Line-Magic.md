@@ -47,6 +47,6 @@ ssh -L 9998:<host2>:22 -N <user>@<host1>
 ssh -L 9999:localhost:1234 -N -p 9998 <user>@localhost
 ```
 
-* start job on `<host2>` listening on port 1234
+* start job on `<host2>` listening on port 1234 (e.g., `jupyter notebook --no-browser --port=1234`)
 * open browser and go to `localhost:9999`
 
