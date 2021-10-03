@@ -28,6 +28,13 @@ Counting video frames in `input.mp4`:
 
     ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 input.mp4
 
+Remove flicker from fluorescent lights (60fps):
+
+    ffmpeg -fflags +genpts -i ${INPUT} -fflags +genpts -i ${INPUT} \
+       -filter_complex "[0:v]setpts=PTS-STARTPTS[top]; [1:v]setpts=PTS-STARTPTS+.017/TB, format=yuva420p, colorchannelmixer=aa=0.5[bottom]; [top][bottom]overlay=shortest=1" \
+       -c:v libx264 -crf 26 -an ${OUTPUT}
+
+
 ## Ubuntu Network Troubles
 
     sudo service network-manager restart
