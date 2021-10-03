@@ -26,7 +26,7 @@ Displaying frame size for each video in a directory:
 
 Counting video frames in `input.mp4`:
 
-    ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=nb_read_frames -of csv=p=0 input.mp4
+    ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 input.mp4
 
 ## Ubuntu Network Troubles
 
