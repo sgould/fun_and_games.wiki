@@ -24,6 +24,10 @@ Displaying frame size for each video in a directory:
 
      for i in <dir>/*; do ffprobe -v error -show_streams ${i} | grep "^width"; done
 
+Counting video frames in `input.mp4`:
+
+    ffprobe -v error -select_streams v:0 -count_frames -show_entries stream=nb_read_frames -of csv=p=0 input.mp4
+
 ## Ubuntu Network Troubles
 
     sudo service network-manager restart
