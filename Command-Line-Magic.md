@@ -49,6 +49,11 @@ disown -h <process id>  # disown the process so that it continues running when t
 jobs                    # get list of suspended jobs
 bg <job id>             # continue running the job in the background
 ```
+## Remote Jupyter Notebook
+
+* from localhost `ssh <user>@<host> -NL 9999:localhost:1234`
+* on `<host>` run `jupyter notebook --no-browser --port=1234`
+* open browser on localhost and go to `localhost:9999`
 
 ## Multi-hop SSH Forwarding
 
