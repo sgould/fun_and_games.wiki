@@ -66,3 +66,10 @@ ssh -L 9999:localhost:1234 -N -p 9998 <user>@localhost
 * start job on `<host2>` listening on port 1234 (e.g., `jupyter notebook --no-browser --port=1234`)
 * open browser and go to `localhost:9999`
 
+## Compressing PDFs
+
+```
+gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dPDFSETTINGS=/ebook -dNOPAUSE -dQUIET -dBATCH -sOutputFile=${out} ${in}
+```
+
+The `PDFSETTINGS` parameter can also be `/screen`, `/ebook`, `/prepress` and `/printer`.
