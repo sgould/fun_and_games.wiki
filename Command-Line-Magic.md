@@ -69,7 +69,7 @@ ssh -L 9999:localhost:1234 -N -p 9998 <user>@localhost
 ## Compressing PDFs
 
 ```
-gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.5 -dColorImageResolution=75 -dPDFSETTINGS=/screen -dNOPAUSE -dQUIET -dBATCH -sOutputFile=${out} ${in}
+gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.5 -dColorImageResolution=75 -dColorImageDownsampleType=/Bicubic -dPDFSETTINGS=/screen -dNOPAUSE -dQUIET -dBATCH -sOutputFile=${out} ${in}
 ```
 
 The `PDFSETTINGS` parameter can also be `/screen`, `/ebook`, `/prepress` and `/printer`.
