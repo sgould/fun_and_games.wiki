@@ -66,6 +66,13 @@ ssh -L 9999:localhost:1234 -N -p 9998 <user>@localhost
 * start job on `<host2>` listening on port 1234 (e.g., `jupyter notebook --no-browser --port=1234`)
 * open browser and go to `localhost:9999`
 
+## Multi-hop SSH Forwarding for Static Webserving
+
+```
+ssh -J <user>@<gateway> -L 8080:127.0.0.1:8080 <user>@<webserver>
+python -m http.server 8080
+```
+
 ## Compressing PDFs
 
 ```
