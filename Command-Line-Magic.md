@@ -80,3 +80,11 @@ gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.5 -dColorImageResolution=75 -dDownsa
 ```
 
 The `PDFSETTINGS` parameter can also be `/screen`, `/ebook`, `/prepress` and `/printer`.
+
+## Killing Jobs
+
+To kill processes running on a GPU:
+```
+kill -9 $(nvidia-smi --query-compute-apps=pid --format=csv,noheader)
+```
+
